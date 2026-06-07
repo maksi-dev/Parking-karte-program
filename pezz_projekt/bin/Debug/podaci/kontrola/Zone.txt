@@ -1,0 +1,7 @@
+I Zona;1.60
+I Zona 1/2 h;0.80
+II Zona;0.70
+II.3 Zona;0.70
+III Zona;0.30
+IV.1 Zona 7 - 16 h;0.70
+IV.2 Zona 7 - 20 h;1.30

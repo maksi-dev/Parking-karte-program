@@ -1,0 +1,50 @@
+C:\Users\student\Desktop\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe.config
+C:\Users\student\Desktop\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe
+C:\Users\student\Desktop\projekt\pezz_projekt\bin\Debug\pezz_projekt.pdb
+C:\Users\student\Desktop\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.AssemblyReference.cache
+C:\Users\student\Desktop\projekt\pezz_projekt\obj\Debug\pezz_projekt.Form1.resources
+C:\Users\student\Desktop\projekt\pezz_projekt\obj\Debug\pezz_projekt.Properties.Resources.resources
+C:\Users\student\Desktop\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.GenerateResource.cache
+C:\Users\student\Desktop\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\projekt\pezz_projekt\obj\Debug\pezz_projekt.exe
+C:\Users\student\Desktop\projekt\pezz_projekt\obj\Debug\pezz_projekt.pdb
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe.config
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\bin\Debug\pezz_projekt.pdb
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.AssemblyReference.cache
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.Form1.resources
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.Properties.Resources.resources
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.GenerateResource.cache
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.CoreCompileInputs.cache
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.exe
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.pdb
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe.config
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\bin\Debug\pezz_projekt.pdb
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.AssemblyReference.cache
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\obj\Debug\pezz_projekt.Form1.resources
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\obj\Debug\pezz_projekt.Properties.Resources.resources
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.GenerateResource.cache
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.CoreCompileInputs.cache
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\obj\Debug\pezz_projekt.exe
+C:\Users\student\Downloads\niop projekt2\projekt\pezz_projekt\obj\Debug\pezz_projekt.pdb
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe.config
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\bin\Debug\pezz_projekt.pdb
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.AssemblyReference.cache
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\obj\Debug\pezz_projekt.Form1.resources
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\obj\Debug\pezz_projekt.Properties.Resources.resources
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.GenerateResource.cache
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.CoreCompileInputs.cache
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\obj\Debug\pezz_projekt.exe
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\niop projekt 4\projekt\pezz_projekt\obj\Debug\pezz_projekt.pdb
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe.config
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\bin\Debug\pezz_projekt.exe
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\bin\Debug\pezz_projekt.pdb
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.AssemblyReference.cache
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.Form1.resources
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.Properties.Resources.resources
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.GenerateResource.cache
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.csproj.CoreCompileInputs.cache
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.exe
+C:\Users\maks odmor\Desktop\  \3raz\NIOP\Pezelj_ParkingProjekt\projekt\pezz_projekt\obj\Debug\pezz_projekt.pdb
